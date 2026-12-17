@@ -4,7 +4,6 @@ Architectural Indian couture & contemporary tailoring e-commerce and occasion-re
 
 - **Live Storefront (Vercel):** https://terracottaatelier.vercel.app
 - **Live Backend API (Render):** https://terracotta-atelier.onrender.com
-- **Main Application Repo:** https://github.com/yeshwantha12307-spec/terracotta_atelier
 
 ---
 
