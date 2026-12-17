@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="TERRACOTTA ATELIER Full-Stack System Architecture">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F1EA"/>
+      <stop offset="100%" stop-color="#EBE5DA"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B85038"/>
+      <stop offset="100%" stop-color="#9C3F2A"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#181818" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrowTerracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#B85038"/>
+    </marker>
+    <marker id="arrowCharcoal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#4A3525"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="720" fill="url(#bgGrad)"/>
+  <rect x="20" y="20" width="1160" height="680" fill="none" stroke="#181818" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="60" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#181818" letter-spacing="1">
+    TERRACOTTA ATELIER.
+  </text>
+  <text x="60" y="98" font-family="'Courier New', monospace" font-size="12" fill="#B85038" letter-spacing="2.5">
+    FULL-STACK ARCHITECTURE · VERCEL + RENDER + NEON POSTGRESQL + RAZORPAY + RESEND
+  </text>
+  <line x1="60" y1="116" x2="1140" y2="116" stroke="#181818" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Layer 1: Client / Vercel -->
+  <g filter="url(#cardShadow)">
+    <rect x="60" y="152" width="320" height="360" rx="8" fill="#FAF8F4" stroke="#181818" stroke-opacity="0.18" stroke-width="1.2"/>
+  </g>
+  <rect x="60" y="152" width="320" height="44" rx="8" fill="url(#accentGrad)"/>
+  <rect x="60" y="180" width="320" height="16" fill="url(#accentGrad)"/>
+  <text x="80" y="180" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#F5F1EA" letter-spacing="1.6">
+    01 · CLIENT STOREFRONT (VERCEL)
+  </text>
+
+  <text x="80" y="224" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#181818">React 19 + Vite 8 + Tailwind v4</text>
+  <text x="80" y="244" font-family="Arial, sans-serif" font-size="12" fill="#4A3525">https://terracottaatelier.vercel.app</text>
+
+  <rect x="80" y="262" width="280" height="52" rx="4" fill="#EBE5DA" stroke="#181818" stroke-opacity="0.12"/>
+  <text x="92" y="283" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#181818">3D Brass Rail &amp; Textile Loupe</text>
+  <text x="92" y="301" font-family="Arial, sans-serif" font-size="11" fill="#4A3525">Unlimited hangers, 60fps marquee, 2.5x zoom</text>
+
+  <rect x="80" y="324" width="280" height="52" rx="4" fill="#EBE5DA" stroke="#181818" stroke-opacity="0.12"/>
+  <text x="92" y="345" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#181818">Cart, 7% GST &amp; Rental Calendar</text>
+  <text x="92" y="363" font-family="Arial, sans-serif" font-size="11" fill="#4A3525">ATELIER10 promo, date blocking, localStorage</text>
+
+  <rect x="80" y="386" width="280" height="52" rx="4" fill="#EBE5DA" stroke="#181818" stroke-opacity="0.12"/>
+  <text x="92" y="407" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#181818">Admin Studio (Ctrl+Shift+A)</text>
+  <text x="92" y="425" font-family="Arial, sans-serif" font-size="11" fill="#4A3525">PIN-gated rail curation &amp; live order ledger</text>
+
+  <rect x="80" y="448" width="280" height="46" rx="4" fill="#F5F1EA" stroke="#C5A059" stroke-width="1"/>
+  <text x="92" y="468" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#B85038">src/services/api.ts + ErrorBoundary</text>
+  <text x="92" y="484" font-family="Arial, sans-serif" font-size="11" fill="#4A3525">In-flight dedup &amp; static fallback safety</text>
+
+  <!-- Layer 2: Backend API / Render -->
+  <g filter="url(#cardShadow)">
+    <rect x="440" y="152" width="320" height="360" rx="8" fill="#FAF8F4" stroke="#181818" stroke-opacity="0.18" stroke-width="1.2"/>
+  </g>
+  <rect x="440" y="152" width="320" height="44" rx="8" fill="#181818"/>
+  <rect x="440" y="180" width="320" height="16" fill="#181818"/>
+  <text x="460" y="180" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#F5F1EA" letter-spacing="1.6">
+    02 · EXPRESS API (RENDER)
+  </text>
+
+  <text x="460" y="224" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#181818">Node.js + Express + Zod</text>
+  <text x="460" y="244" font-family="Arial, sans-serif" font-size="12" fill="#4A3525">https://terracotta-atelier.onrender.com</text>
+
+  <rect x="460" y="262" width="280" height="52" rx="4" fill="#EBE5DA" stroke="#181818" stroke-opacity="0.12"/>
+  <text x="472" y="283" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#181818">Security &amp; Edge Hardening</text>
+  <text x="472" y="301" font-family="Arial, sans-serif" font-size="11" fill="#4A3525">CORS allowlist, security headers, rate limits</text>
+
+  <rect x="460" y="324" width="280" height="52" rx="4" fill="#EBE5DA" stroke="#181818" stroke-opacity="0.12"/>
+  <text x="472" y="345" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#181818">Authoritative Order Engine</text>
+  <text x="472" y="363" font-family="Arial, sans-serif" font-size="11" fill="#4A3525">Server pricing, 7% GST, rental conflict guard</text>
+
+  <rect x="460" y="386" width="280" height="52" rx="4" fill="#EBE5DA" stroke="#181818" stroke-opacity="0.12"/>
+  <text x="472" y="407" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#181818">Constant-Time Auth &amp; Verify</text>
+  <text x="472" y="425" font-family="Arial, sans-serif" font-size="11" fill="#4A3525">HMAC SHA-256 timingSafeEqual &amp; PIN guard</text>
+
+  <rect x="460" y="448" width="280" height="46" rx="4" fill="#F5F1EA" stroke="#C5A059" stroke-width="1"/>
+  <text x="472" y="468" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#B85038">GET /api/products · POST /api/orders</text>
+  <text x="472" y="484" font-family="'Courier New', monospace" font-size="11" fill="#4A3525">POST /api/payments/verify · /api/admin/*</text>
+
+  <!-- Layer 3A: Neon PostgreSQL -->
+  <g filter="url(#cardShadow)">
+    <rect x="820" y="152" width="320" height="170" rx="8" fill="#FAF8F4" stroke="#181818" stroke-opacity="0.18" stroke-width="1.2"/>
+  </g>
+  <rect x="820" y="152" width="320" height="40" rx="8" fill="#3A281E"/>
+  <rect x="820" y="176" width="320" height="16" fill="#3A281E"/>
+  <text x="840" y="177" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#F5F1EA" letter-spacing="1.4">
+    03 · NEON POSTGRESQL + PRISMA
+  </text>
+  <text x="840" y="216" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#181818">Prisma ORM v6 (Atomic $transaction)</text>
+  <text x="840" y="238" font-family="'Courier New', monospace" font-size="11" fill="#4A3525">• Product (33 catalog items)</text>
+  <text x="840" y="256" font-family="'Courier New', monospace" font-size="11" fill="#4A3525">• ProductVariant (stock decrement)</text>
+  <text x="840" y="274" font-family="'Courier New', monospace" font-size="11" fill="#4A3525">• Booking (date lock &amp; overlap check)</text>
+  <text x="840" y="292" font-family="'Courier New', monospace" font-size="11" fill="#4A3525">• Order &amp; OrderItem (INR ledger)</text>
+
+  <!-- Layer 3B: Razorpay -->
+  <g filter="url(#cardShadow)">
+    <rect x="820" y="342" width="320" height="100" rx="8" fill="#FAF8F4" stroke="#181818" stroke-opacity="0.18" stroke-width="1.2"/>
+  </g>
+  <rect x="820" y="342" width="320" height="36" rx="8" fill="#B85038"/>
+  <rect x="820" y="362" width="320" height="16" fill="#B85038"/>
+  <text x="840" y="365" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#F5F1EA" letter-spacing="1.4">
+    04 · RAZORPAY GATEWAY
+  </text>
+  <text x="840" y="400" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#181818">Orders API + Checkout.js Popup</text>
+  <text x="840" y="420" font-family="Arial, sans-serif" font-size="11" fill="#4A3525">UPI / Card capture → HMAC SHA-256 verify</text>
+
+  <!-- Layer 3C: Resend -->
+  <g filter="url(#cardShadow)">
+    <rect x="820" y="458" width="320" height="100" rx="8" fill="#FAF8F4" stroke="#181818" stroke-opacity="0.18" stroke-width="1.2"/>
+  </g>
+  <rect x="820" y="458" width="320" height="36" rx="8" fill="#4A3525"/>
+  <rect x="820" y="478" width="320" height="16" fill="#4A3525"/>
+  <text x="840" y="481" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#F5F1EA" letter-spacing="1.4">
+    05 · RESEND EMAIL RECEIPTS
+  </text>
+  <text x="840" y="516" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#181818">server/email.ts (Non-blocking Async)</text>
+  <text x="840" y="536" font-family="Arial, sans-serif" font-size="11" fill="#4A3525">Triggered on PAID verification or COD order</text>
+
+  <!-- Arrows -->
+  <line x1="380" y1="290" x2="432" y2="290" stroke="#B85038" stroke-width="2" marker-end="url(#arrowTerracotta)"/>
+  <text x="406" y="280" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" fill="#B85038">HTTPS</text>
+
+  <line x1="380" y1="400" x2="432" y2="400" stroke="#4A3525" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrowCharcoal)"/>
+
+  <line x1="760" y1="238" x2="812" y2="238" stroke="#B85038" stroke-width="2" marker-end="url(#arrowTerracotta)"/>
+  <line x1="760" y1="392" x2="812" y2="392" stroke="#B85038" stroke-width="2" marker-end="url(#arrowTerracotta)"/>
+  <path d="M 760 472 L 790 472 L 790 508 L 812 508" fill="none" stroke="#4A3525" stroke-width="1.8" marker-end="url(#arrowCharcoal)"/>
+
+  <!-- Footer Summary Bar -->
+  <rect x="60" y="592" width="1080" height="84" rx="6" fill="#FAF8F4" stroke="#181818" stroke-opacity="0.14"/>
+  <text x="84" y="622" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#B85038" letter-spacing="1.5">
+    KEY SECURITY &amp; RELIABILITY GUARANTEES
+  </text>
+  <text x="84" y="646" font-family="Arial, sans-serif" font-size="12" fill="#181818">
+    • Server-side authoritative pricing &amp; 7% GST   • Atomic Prisma $transaction booking + stock lock   • Constant-time HMAC &amp; PIN checks
+  </text>
+  <text x="84" y="664" font-family="Arial, sans-serif" font-size="12" fill="#4A3525">
+    • CORS allowlist + per-IP rate limiting   • Zero client-side secret exposure   • Graceful localStorage &amp; offline preview fallbacks
+  </text>
+</svg>
